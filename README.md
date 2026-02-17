@@ -28,12 +28,6 @@ I design and implement **scalable, secure, and maintainable systems** across dom
 
 ---
 
-## GitHub Activity
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=kevinheyer&show_icons=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kevinheyer&layout=compact&theme=transparent)
-
----
-
 ## Open Source Contributions
 I contribute to projects that emphasize:
 - **Transparency:** Clear documentation and logical structure.
