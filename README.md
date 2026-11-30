@@ -1,46 +1,47 @@
 # Kevin Heyer
-**System Architect | Full Solution Admin | Compliance Specialist | Cross-Disciplinary Problem Solver**
 
-[![More from Me](https://img.shields.io/badge/More%20from%20myself-8A2BE2)](https://kevin.heyer.systems)
+**System Architect · Full Solution Admin · Compliance Specialist**
 
----
+> Good technology. Clear solutions. In your hands.
 
-## About Me
-I design and implement **scalable, secure, and maintainable systems** across domains—from backend architecture to DevOps automation. My approach combines **rigorous engineering principles** with **pragmatic problem-solving**, ensuring robust solutions that align with business goals.
+[![Website](https://img.shields.io/badge/Website-kevin.heyer.systems-315C46?style=for-the-badge)](https://kevin.heyer.systems)
+[![haypack](https://img.shields.io/badge/Project-haypack-A4C8AE?style=for-the-badge&labelColor=101417)](https://kevin.heyer.systems)
 
-- **Core Focus:** System design, modular architecture, compliance automation and process optimization.
-- **Philosophy:** *"Complexity should be managed, not celebrated. Simplicity is the ultimate sophistication."*
+## About
 
----
+I design, build, and operate reliable systems that make day-to-day work easier. My work spans system architecture, Linux infrastructure, automation, security, and compliance, with a focus on solutions that stay understandable and maintainable.
 
-## Expertise & Toolbox
-| Domain            | Key Technologies & Concepts                                                                 |
-|-------------------|---------------------------------------------------------------------------------------------|
-| **System Design** | Microservices, Monolithic Modularization, API-First Architecture, Event-Driven Systems      |
-| **Infrastructure**| Linux (Debian, NixOS), Virtualization (Proxmox), Containerization (Docker)                  |
-| **Automation**    | Ansible, Terraform, Bash/Python Scripting, CI/CD Pipelines                                  |
-| **Security**      | Firewall Policies (FireHOL,OpenWRT), SELinux/AppArmor, TLS/SSL, Vulnerability Assessment    |
-| **Networking**    | TCP/IP, VPNs (WireGuard, OpenVPN), Load Balancing (Traefik, Nginx)                          |
-| **Monitoring**    | Prometheus, Grafana,                                                                        |
-| **Databases**     | PostgreSQL, MySQL, MSSQL, Redis, Elasticsearch                                              |
-| **Cloud**         | On-Premise Hybrid Solutions                                                                 |
-| **Collaboration** | Git, Markdown, Asana                                                                        |
+I work with startups, small businesses, and growing teams on IT decisions, digital services, and the systems behind them. I explain technical choices in plain language and make responsibilities clear.
 
----
+## Featured project: haypack
 
-## Open Source Contributions
-I contribute to projects that emphasize:
-- **Transparency:** Clear documentation and logical structure.
-- **Security:** Proactive vulnerability management.
-- **Efficiency:** Automation to reduce toil.
+**haypack makes self-hosting easier to provide, configure, and maintain.** It is the technical foundation for Heyer.Systems Managed Infrastructure and also supports self-managed environments.
 
----
+- **Community Quick Apps:** Free and open source services that can be deployed and updated consistently, with options for LXC, virtual machines, or Docker.
+- **Operations modules:** Add-ons for existing containers and virtual machines, including restic backups, Prometheus monitoring, automated updates, and security reports.
+- **haypack Pro:** In development for organizations that need inventory, configuration, provisioning, and audit evidence across their infrastructure.
 
-## How to Collaborate
-- **Consulting:** System design reviews, security audits, or DevOps workflow optimization.
-- **Mentoring:** Guidance on Linux administration, scripting, or infrastructure automation.
-- **Contact:**
-  - **Email:** [kevin@heyer.systems](mailto:kevin@heyer.systems)
+[Explore haypack and my work on my website →](https://kevin.heyer.systems)
 
----
-*"The best systems are those that disappear into the background—reliable, unobtrusive, and always functional."*
+## What I work on
+
+| Area | Focus |
+| --- | --- |
+| System architecture | Modular systems, API-first design, and practical integration |
+| Infrastructure | Debian, NixOS, Proxmox, containers, and hybrid environments |
+| Automation | Ansible, Terraform, scripting, and CI/CD workflows |
+| Security and compliance | Secure configuration, vulnerability assessment, and clear operational evidence |
+| Networking and operations | TCP/IP, WireGuard, firewalls, reverse proxies, monitoring, and databases |
+
+## How I work
+
+- **Clear:** I explain technical terms when they matter to a decision.
+- **Practical:** I automate repetitive work and keep systems maintainable.
+- **Responsible:** I document ownership, support, updates, and recovery expectations.
+
+## Get in touch
+
+For system design, security reviews, infrastructure automation, or collaboration:
+
+**Email:** [kevin@heyer.systems](mailto:kevin@heyer.systems)  
+**Website:** [kevin.heyer.systems](https://kevin.heyer.systems)
