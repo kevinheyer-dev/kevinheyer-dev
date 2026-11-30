@@ -1,47 +1,39 @@
-# Kevin Heyer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heyer-systems-dark.png">
+  <img alt="heyer.systems" src="assets/heyer-systems-light.png" width="440">
+</picture>
 
-**System Architect · Full Solution Admin · Compliance Specialist**
+# Gute Technik. Klare Lösungen.
 
-> Good technology. Clear solutions. In your hands.
+### *In Ihrer Hand.*
 
-[![Website](https://img.shields.io/badge/Website-kevin.heyer.systems-315C46?style=for-the-badge)](https://kevin.heyer.systems)
-[![haypack](https://img.shields.io/badge/Project-haypack-A4C8AE?style=for-the-badge&labelColor=101417)](https://kevin.heyer.systems)
+Ich automatisiere Abläufe, baue Websites, die Sie selbst pflegen können, und begleite Sie bei IT-Entscheidungen persönlich.
 
-## About
+[**Website besuchen →**](https://heyer.systems) · [Kontakt aufnehmen](mailto:kevin@heyer.systems)
 
-I design, build, and operate reliable systems that make day-to-day work easier. My work spans system architecture, Linux infrastructure, automation, security, and compliance, with a focus on solutions that stay understandable and maintainable.
+---
 
-I work with startups, small businesses, and growing teams on IT decisions, digital services, and the systems behind them. I explain technical choices in plain language and make responsibilities clear.
+## haypack
 
-## Featured project: haypack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/haypack-dark.svg">
+  <img alt="haypack" src="assets/haypack-light.svg" width="260">
+</picture>
 
-**haypack makes self-hosting easier to provide, configure, and maintain.** It is the technical foundation for Heyer.Systems Managed Infrastructure and also supports self-managed environments.
+**Self-Hosting auf einem soliden Fundament.** haypack vereinfacht Bereitstellung, Konfiguration und Wartung selbst gehosteter Dienste auf Proxmox VE und Debian.
 
-- **Community Quick Apps:** Free and open source services that can be deployed and updated consistently, with options for LXC, virtual machines, or Docker.
-- **Operations modules:** Add-ons for existing containers and virtual machines, including restic backups, Prometheus monitoring, automated updates, and security reports.
-- **haypack Pro:** In development for organizations that need inventory, configuration, provisioning, and audit evidence across their infrastructure.
+- **Community Quick Apps** für beliebte Open-Source-Dienste – einheitlich bereitgestellt und aktualisiert.
+- **Betriebsmodule** für Backups, Monitoring, automatische Updates und Sicherheitsberichte.
+- **haypack Pro** entsteht für Inventar, Konfiguration und nachvollziehbare Änderungen in Organisationen.
 
-[Explore haypack and my work on my website →](https://kevin.heyer.systems)
+[**haypack entdecken →**](https://haypack.dev)
 
-## What I work on
+---
 
-| Area | Focus |
-| --- | --- |
-| System architecture | Modular systems, API-first design, and practical integration |
-| Infrastructure | Debian, NixOS, Proxmox, containers, and hybrid environments |
-| Automation | Ansible, Terraform, scripting, and CI/CD workflows |
-| Security and compliance | Secure configuration, vulnerability assessment, and clear operational evidence |
-| Networking and operations | TCP/IP, WireGuard, firewalls, reverse proxies, monitoring, and databases |
+## Woran ich arbeite
 
-## How I work
+Systemarchitektur · Linux und Proxmox · Automatisierung · IT-Sicherheit und Compliance · Netzwerke und Betrieb
 
-- **Clear:** I explain technical terms when they matter to a decision.
-- **Practical:** I automate repetitive work and keep systems maintainable.
-- **Responsible:** I document ownership, support, updates, and recovery expectations.
+Ich arbeite mit Startups, kleinen Unternehmen und Dienstleistern. Dabei erkläre ich technische Entscheidungen verständlich und mache Zuständigkeiten klar.
 
-## Get in touch
-
-For system design, security reviews, infrastructure automation, or collaboration:
-
-**Email:** [kevin@heyer.systems](mailto:kevin@heyer.systems)  
-**Website:** [kevin.heyer.systems](https://kevin.heyer.systems)
+[heyer.systems](https://heyer.systems) · [kevin@heyer.systems](mailto:kevin@heyer.systems)
